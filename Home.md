@@ -1,4 +1,4 @@
-# Auth-service
+# Auth-Service Dokumentation
 
 **Auth-service** håndtere authentication af vores brugere i vores auktionshus. Man kan tilgå servicen igennem Nginx-servicen som ruter den igennem port 4000: `localhost:4000/auth/`
 
